@@ -20,7 +20,7 @@ PC ports of MLB The Show, all run from one launcher, with a local stand-in for t
 ## 🦸 Marvel and X-Men
 - [legends-classic](https://github.com/ChronoRixun/legends-classic): build a PC version of X-Men Legends (2004) from your own discs
 - [ultimate-legends](https://github.com/ChronoRixun/ultimate-legends): a community launcher for Marvel: Ultimate Alliance and X-Men Legends
-- [xml2-fix](https://github.com/ChronoRixun/xml2-fix): Xbox controllers and online play for X-Men Legends II
+- [xml2-fix](https://github.com/ChronoRixun/xml2-fix): Xbox controllers and ~~online play for X-Men Legends II~~ OpenSpy shut down 12/10/2026
 - [mua-controller-fix](https://github.com/ChronoRixun/mua-controller-fix): native Xbox controller support for Marvel: Ultimate Alliance 1 & 2
 
 ## 🧰 Tools
