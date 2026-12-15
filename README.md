@@ -14,7 +14,9 @@ PC ports of MLB The Show, all run from one launcher, with a local stand-in for t
 | [show20-pc](https://github.com/ChronoRixun/show20-pc) | MLB The Show 20 (PS4) |
 
 📝 Patch notes: [theshowpc.aethyrion.org](https://theshowpc.aethyrion.org/)
+
 💬 Join the community, report bugs, or grab something from **#help-wanted**: [The Show PC on Discord](https://discord.gg/uJ729Q9TYJ)
+
 🤝 Contributions welcome: every repo has a CONTRIBUTING guide (with a Spanish summary). Testers with AMD or older NVIDIA cards are especially wanted.
 
 ## 🦸 Marvel and X-Men
