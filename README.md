@@ -9,6 +9,7 @@ PC ports of MLB The Show, all run from one launcher, with a local stand-in for t
 |---|---|
 | [show-pc-launcher](https://github.com/ChronoRixun/show-pc-launcher) | The launcher: one tile per game, updates, mods, logs for support |
 | [show26-pc](https://github.com/ChronoRixun/show26-pc) | MLB The Show 26 (PS5) |
+| [show24IC-pc](https://github.com/ChronoRixun/show24IC-pc) | MLB The Show 24 : International Classic |
 | [show24-pc](https://github.com/ChronoRixun/show24-pc) | MLB The Show 24 (PS4), with head-to-head play on the Beta channel |
 | [show23-pc](https://github.com/ChronoRixun/show23-pc) | MLB The Show 23 (PS4), with head-to-head play on the Beta channel |
 | [show22-pc](https://github.com/ChronoRixun/show22-pc) | MLB The Show 22 (PS4) |
